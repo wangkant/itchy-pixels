@@ -1,6 +1,6 @@
-# DermAsk
+# Itchy Pixels
 
-**Beyond the Image: Do Patient-Reported Symptoms Improve Skin-Condition Classification?**
+**Do Patient-Reported Symptoms Improve Skin-Condition Classification?**
 
 ## Research question
 
