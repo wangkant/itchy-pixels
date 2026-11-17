@@ -48,9 +48,9 @@ we only look at 10 conditions, and the people in SCIN chose to upload their phot
 ## How to run
 
 1. Accept the terms on the [Derm Foundation page](https://huggingface.co/google/derm-foundation),
-   download `scin_dataset_precomputed_embeddings.npz` and put it in `data/raw/`.
-2. Run `notebooks/explore.ipynb` for the data overview plots.
-3. Run `notebooks/compare.ipynb` for the three models (takes about 2 minutes).
+   download `scin_dataset_precomputed_embeddings.npz` and put it in `data/`.
+2. Run `notebooks/01_explore.ipynb` for the data overview plots.
+3. Run `notebooks/02_compare.ipynb` for the three models (takes about 2 minutes).
 
 Needs numpy, pandas, scikit-learn, matplotlib and jupyter.
 
@@ -61,7 +61,7 @@ from Google Research, released under the
 [SCIN Data Use License](https://github.com/google-research-datasets/scin/blob/main/LICENSE).
 The license forbids any attempt to re-identify the people in the data.
 
-- `data/raw/*.csv` are unmodified copies of the four SCIN tables (5,033 cases): patient-reported
+- `data/*.csv` are unmodified copies of the four SCIN tables (5,033 cases): patient-reported
   answers in `scin_cases.csv`, dermatologist labels in `scin_labels.csv`, and the question text
   for both.
 - Image features come from Google's [Derm Foundation](https://huggingface.co/google/derm-foundation)
@@ -70,26 +70,24 @@ The license forbids any attempt to re-identify the people in the data.
 - The notebooks don't need the photos. If you want to look at them (10,380 files, about 12.6 GB):
 
   ```
-  python src/download_images.py
+  python scripts/download_images.py
   ```
 
-  They land in `data/raw/images/`. One image listed in `scin_cases.csv` is missing from the
+  They land in `data/images/`. One image listed in `scin_cases.csv` is missing from the
   source and is reported as HTTP 404.
 
 ## Layout
 
 ```
-data/raw/         SCIN tables (tracked), embeddings and images (local only)
-data/processed/   empty for now
+data/               SCIN tables (tracked), embeddings and photos (local only)
 notebooks/
-  explore.ipynb   data overview
-  compare.ipynb   image vs questionnaire vs both
-src/              download script for the photos
-models/           empty for now
+  01_explore.ipynb  data overview
+  02_compare.ipynb  image vs questionnaire vs both
+scripts/            download script for the photos
 results/
-  figures/        plots and the method figure
-  tables/         AUROC tables, fusion gain, top-k accuracy, questionnaire ablation
-docs/             proposal, assignment requirements, meeting notes
-references/       papers and dataset documentation
-slides/           final presentation
+  figures/          plots and the method figure
+  tables/           AUROC tables, fusion gain, top-k accuracy, questionnaire ablation
+docs/               proposal, assignment requirements, meeting notes
+references/         papers and dataset documentation
+slides/             final presentation
 ```
