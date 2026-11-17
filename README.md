@@ -22,11 +22,30 @@ using traditional approaches. Our findings could help inform the development of 
 accessible and equitable AI-assisted telehealth tools, while identifying limitations
 that must be addressed before clinical implementation.
 
+## Data
+
+We use the [SCIN (Skin Condition Image Network) dataset](https://github.com/google-research-datasets/scin)
+from Google Research, released under the
+[SCIN Data Use License](https://github.com/google-research-datasets/scin/blob/main/LICENSE).
+The license forbids any attempt to re-identify the people in the data.
+
+- `data/raw/*.csv` are unmodified copies of the four SCIN tables (5,033 cases): patient-reported
+  answers in `scin_cases.csv`, dermatologist labels in `scin_labels.csv`, and the question text
+  for both.
+- The images (10,380 files, about 12.6 GB) are not in this repository. Download them once with:
+
+  ```
+  python src/download_images.py
+  ```
+
+  They land in `data/raw/images/`. Rerunning skips files that are already there. One image
+  listed in `scin_cases.csv` is missing from the source and is reported as HTTP 404.
+
 ## Layout
 
 ```
 data/
-  raw/          original downloads, never edited
+  raw/          SCIN tables (tracked) and images/ (local only), never edited
   processed/    cleaned tables, splits, resized images
 notebooks/      exploration and one-off analysis
 src/            reusable code: data loading, models, training, evaluation
@@ -39,4 +58,4 @@ references/     papers and dataset documentation
 slides/         final presentation
 ```
 
-Files under `data/` and `models/` stay local and are not tracked by git.
+Apart from the SCIN tables, files under `data/` and `models/` stay local and are not tracked by git.

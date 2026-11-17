@@ -1,8 +1,9 @@
-# datasets and checkpoints stay local
+# images, processed data and checkpoints stay local
 data/raw/*
 data/processed/*
 models/*
 !.gitkeep
+!data/raw/*.csv
 
 __pycache__/
 .ipynb_checkpoints/

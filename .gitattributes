@@ -1,0 +1,2 @@
+# keep the SCIN CSVs byte-identical to the source
+data/raw/*.csv -text
