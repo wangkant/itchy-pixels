@@ -1,0 +1,10 @@
+# datasets and checkpoints stay local
+data/raw/*
+data/processed/*
+models/*
+!.gitkeep
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
