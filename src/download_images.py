@@ -1,4 +1,3 @@
-"""Download the SCIN images listed in scin_cases.csv into data/raw/images/ (about 12.6 GB)."""
 import csv
 import urllib.error
 import urllib.request
@@ -16,11 +15,10 @@ def image_paths():
 
 
 def fetch(path):
-    """Return None on success, or the path and HTTP status on failure."""
     out = RAW / "images" / Path(path).name
     if out.exists():
         return None
-    part = out.with_suffix(".part")  # an interrupted run never leaves a truncated .png
+    part = out.with_suffix(".part")
     try:
         urllib.request.urlretrieve(BUCKET + path, part)
     except urllib.error.HTTPError as e:
