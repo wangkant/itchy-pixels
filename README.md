@@ -1,16 +1,26 @@
 # Itchy Pixels
 
-**Do Patient-Reported Symptoms Improve Skin-Condition Classification?**
+**Beyond Skin Images: Improving Dermatological Classification and Equity in Telehealth Through Patient-Reported Symptoms**
 
-## Research question
+## Project description
 
-Do patient-reported symptoms improve the accuracy and fairness of machine learning
-models for dermatological condition classification compared with using skin images alone?
-
-- **Application:** teledermatology and preliminary skin-condition assessment
-- **Stakeholders:** patients, dermatologists, healthcare providers delivering remote care
-- **Methods:** image classification, tabular classification, multimodal learning, feature ablation
-- **Outcome:** whether asking patients about symptoms improves predictions, overall and across skin tones
+Skin conditions can appear differently across skin tones, creating challenges for
+image-based machine learning models and potentially contributing to disparities in
+dermatological care. These challenges are particularly relevant to telehealth, where
+healthcare providers often rely on patient-submitted photographs and symptom
+descriptions for remote assessments. Our project investigates whether combining skin
+images with patient-reported symptoms can improve dermatological condition
+classification and reduce performance differences across skin tones. Using Google's
+Skin Condition Image Network (SCIN) dataset, we will compare machine learning models
+trained on images alone, symptoms alone, and a combination of both. We will evaluate
+classification performance and examine whether incorporating symptoms improves
+predictions across different skin-tone groups. Key stakeholders include patients,
+particularly those with limited access to dermatologists, healthcare providers, and
+telehealth platforms. Machine learning is well suited to this problem because it can
+identify patterns across visual and symptom data that may be difficult to capture
+using traditional approaches. Our findings could help inform the development of more
+accessible and equitable AI-assisted telehealth tools, while identifying limitations
+that must be addressed before clinical implementation.
 
 ## Layout
 
