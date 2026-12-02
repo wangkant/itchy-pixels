@@ -87,7 +87,4 @@ scripts/            download script for the photos
 results/
   figures/          plots and the method figure
   tables/           AUROC tables, fusion gain, top-k accuracy, questionnaire ablation
-docs/               proposal, assignment requirements, meeting notes
-references/         papers and dataset documentation
-slides/             final presentation
 ```
